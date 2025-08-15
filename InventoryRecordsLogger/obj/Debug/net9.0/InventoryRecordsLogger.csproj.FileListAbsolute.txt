@@ -1,0 +1,14 @@
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\bin\Debug\net9.0\InventoryRecordsLogger.exe
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\bin\Debug\net9.0\InventoryRecordsLogger.deps.json
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\bin\Debug\net9.0\InventoryRecordsLogger.runtimeconfig.json
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\bin\Debug\net9.0\InventoryRecordsLogger.dll
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\bin\Debug\net9.0\InventoryRecordsLogger.pdb
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\obj\Debug\net9.0\InventoryRecordsLogger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\obj\Debug\net9.0\InventoryRecordsLogger.AssemblyInfoInputs.cache
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\obj\Debug\net9.0\InventoryRecordsLogger.AssemblyInfo.cs
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\obj\Debug\net9.0\InventoryRecordsLogger.csproj.CoreCompileInputs.cache
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\obj\Debug\net9.0\InventoryRecordsLogger.dll
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\obj\Debug\net9.0\refint\InventoryRecordsLogger.dll
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\obj\Debug\net9.0\InventoryRecordsLogger.pdb
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\obj\Debug\net9.0\InventoryRecordsLogger.genruntimeconfig.cache
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\InventoryRecordsLogger\obj\Debug\net9.0\ref\InventoryRecordsLogger.dll

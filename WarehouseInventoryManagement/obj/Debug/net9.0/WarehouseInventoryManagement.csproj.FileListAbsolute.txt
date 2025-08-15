@@ -1,0 +1,14 @@
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\bin\Debug\net9.0\WarehouseInventoryManagement.exe
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\bin\Debug\net9.0\WarehouseInventoryManagement.deps.json
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\bin\Debug\net9.0\WarehouseInventoryManagement.runtimeconfig.json
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\bin\Debug\net9.0\WarehouseInventoryManagement.dll
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\bin\Debug\net9.0\WarehouseInventoryManagement.pdb
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\obj\Debug\net9.0\WarehouseInventoryManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\obj\Debug\net9.0\WarehouseInventoryManagement.AssemblyInfoInputs.cache
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\obj\Debug\net9.0\WarehouseInventoryManagement.AssemblyInfo.cs
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\obj\Debug\net9.0\WarehouseInventoryManagement.csproj.CoreCompileInputs.cache
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\obj\Debug\net9.0\WarehouseInventoryManagement.dll
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\obj\Debug\net9.0\refint\WarehouseInventoryManagement.dll
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\obj\Debug\net9.0\WarehouseInventoryManagement.pdb
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\obj\Debug\net9.0\WarehouseInventoryManagement.genruntimeconfig.cache
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\WarehouseInventoryManagement\obj\Debug\net9.0\ref\WarehouseInventoryManagement.dll

@@ -1,0 +1,14 @@
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.exe
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.deps.json
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.runtimeconfig.json
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.dll
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.pdb
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.AssemblyInfoInputs.cache
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.AssemblyInfo.cs
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.csproj.CoreCompileInputs.cache
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.dll
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\obj\Debug\net9.0\refint\HealthcareSystem.dll
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.pdb
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.genruntimeconfig.cache
+C:\Users\bennydan7\Documents\Codebases\dcit318-assignment3-11024002\HealthcareSystem\obj\Debug\net9.0\ref\HealthcareSystem.dll
